@@ -1,16 +1,15 @@
-## Hi there 👋
+# Olá, eu sou Diego Felix 👋
 
-<!--
-**dgamafelix/dgamafelix** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Movido a café, arquitetura bem pensada e código que resolve problema de verdade. Atualmente mergulhado em Engenharia de Software, bancos de dados relacionais e desenvolvimento de aplicações web e corporativas.
 
-Here are some ideas to get you started:
+### 🛠️ Stack & Ferramentas
+- **Dados & Back-end:** SQL Server (T-SQL) · Python · Modelagem Relacional
+- **Front-end & Web:** React · TypeScript / JavaScript · HTML5 / CSS3
+- **Corporativo:** SharePoint · Microsoft 365 · Automação de Processos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔍 Como eu penso software
+Gosto de enxergar o sistema de ponta a ponta: entender o requisito, estruturar bem os dados (e o histórico deles) e entregar uma interface limpa para quem vai usar.
+
+### 📫 Bora conversar
+- **LinkedIn:** [linkedin.com/in/diegofelix](https://linkedin.com/in/diegofelix)
+- **E-mail:** diego.gama@gmail.com
